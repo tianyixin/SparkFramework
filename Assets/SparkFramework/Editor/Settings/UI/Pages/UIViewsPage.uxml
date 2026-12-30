@@ -1,0 +1,92 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:VisualElement class="spark-catalog">
+        <uie:Toolbar name="view-tabs" class="spark-catalog__tabs" />
+        <ui:TwoPaneSplitView fixed-pane-index="1" fixed-pane-initial-dimension="425" orientation="Horizontal" class="spark-split">
+            <ui:VisualElement class="spark-catalog__list-pane spark-ui-list">
+                <ui:VisualElement class="spark-catalog__list-toolbar">
+                    <uie:ToolbarSearchField name="search-field" class="spark-catalog__search" tooltip="搜索预制体路径或类名" />
+                    <ui:Button name="add-button" text="+ 新增" class="spark-catalog__list-action" />
+                </ui:VisualElement>
+                <ui:MultiColumnListView name="view-table" selection-type="Single" virtualization-method="FixedHeight" fixed-item-height="24" class="spark-table spark-catalog__list" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spark-catalog__detail-pane">
+                <ui:ScrollView vertical-scroller-visibility="Auto" class="spark-page__scroll spark-catalog__detail-scroll">
+                    <ui:VisualElement class="spark-page__body spark-ui-detail">
+                        <ui:Label name="empty-detail" text="未找到匹配的界面" class="spark-ui-detail__class" />
+                        <ui:VisualElement name="view-detail">
+                            <ui:VisualElement name="view-issue" class="spark-catalog__errors" />
+                            <ui:VisualElement class="spark-ui-detail__heading spark-ui-detail__heading--compact">
+                                <ui:VisualElement class="spark-ui-detail__reference">
+                                    <ui:Button name="prefab-reference" class="spark-ui-detail__reference-ping">
+                                        <ui:VisualElement name="prefab-icon" class="spark-ui-detail__icon" picking-mode="Ignore" />
+                                        <ui:Label name="view-name" class="spark-ui-detail__reference-name" picking-mode="Ignore" />
+                                    </ui:Button>
+                                    <ui:VisualElement class="unity-object-field__selector spark-ui-detail__reference-selector" />
+                                </ui:VisualElement>
+                                <ui:Button name="open-prefab-button" text="打开" class="spark-page__action" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="spark-ui-detail__heading">
+                                <ui:VisualElement class="spark-ui-detail__reference">
+                                    <ui:Button name="script-reference" class="spark-ui-detail__reference-ping">
+                                        <ui:VisualElement name="script-icon" class="spark-ui-detail__icon" picking-mode="Ignore" />
+                                        <ui:Label name="view-class" class="spark-ui-detail__reference-name" picking-mode="Ignore" />
+                                    </ui:Button>
+                                    <ui:VisualElement class="unity-object-field__selector spark-ui-detail__reference-selector" />
+                                </ui:VisualElement>
+                                <ui:Button name="open-script-button" text="打开" class="spark-page__action" />
+                            </ui:VisualElement>
+                            <ui:VisualElement name="prefab-settings">
+                                <ui:VisualElement class="spark-ui-detail__section">
+                                    <ui:Label text="层级与排序" class="spark-ui-detail__title" />
+                                    <ui:VisualElement class="spark-ui-detail__placement">
+                                        <ui:DropdownField name="layer-field" label="层级" class="spark-field" />
+                                        <ui:VisualElement name="order-slot" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="spark-ui-detail__section">
+                                    <ui:VisualElement class="spark-ui-detail__heading">
+                                        <ui:Label text="组件状态" class="spark-ui-detail__title" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="spark-ui-status">
+                                        <ui:VisualElement class="spark-ui-status__row spark-ui-status__header">
+                                            <ui:Label text="SafeAreaAdapter" class="spark-table__cell" />
+                                            <ui:Label text="UIAnimation" class="spark-table__cell spark-ui-status__divider" />
+                                            <ui:Label text="PopupMask" class="spark-table__cell spark-ui-status__divider" />
+                                        </ui:VisualElement>
+                                        <ui:VisualElement class="spark-ui-status__row">
+                                            <ui:Label name="safe-area-state" class="spark-table__cell" />
+                                            <ui:Label name="animation-state" class="spark-table__cell spark-ui-status__divider" />
+                                            <ui:Label name="mask-state" class="spark-table__cell spark-ui-status__divider" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="spark-ui-detail__section">
+                                    <ui:VisualElement class="spark-ui-detail__heading">
+                                        <ui:Label text="池化" class="spark-ui-detail__title" />
+                                        <ui:Toggle name="pool-field" text="启用池化" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement name="pool-group" class="spark-ui-pool">
+                                        <ui:VisualElement class="spark-ui-pool__column">
+                                            <ui:Toggle name="auto-cleanup-field" label="自动清理" class="spark-field" />
+                                            <ui:SliderInt name="preload-field" label="预热数量" low-value="0" high-value="16" show-input-field="true" class="spark-field" />
+                                            <ui:SliderInt name="min-keep-field" label="最小保留" low-value="0" high-value="32" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                        <ui:VisualElement class="spark-ui-pool__column">
+                                            <ui:Toggle name="auto-release-field" label="自动释放" class="spark-field" />
+                                            <ui:SliderInt name="max-count-field" label="最大缓存" low-value="0" high-value="128" show-input-field="true" class="spark-field" />
+                                            <ui:SliderInt name="min-keep-percent-field" label="最小保留 %" low-value="0" high-value="100" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement name="entry-actions" class="spark-catalog__detail-footer">
+                    <ui:Button name="cancel-entry-button" text="取消" class="spark-dialog__button" />
+                    <ui:Button name="save-entry-button" text="保存" class="spark-dialog__button spark-dialog__button--primary spark-catalog__save" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:TwoPaneSplitView>
+    </ui:VisualElement>
+</ui:UXML>

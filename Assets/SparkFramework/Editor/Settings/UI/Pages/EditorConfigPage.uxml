@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="UI" class="spark-section-header" />
+            <ui:VisualElement class="spark-field spark-field--row">
+                <ui:Label text="UI 预制体目录" class="unity-base-field__label" />
+                <ui:TextField name="ui-directory-field" class="spark-path-field" />
+                <ui:Button name="select-directory-button" text="选择" class="spark-path-button" />
+            </ui:VisualElement>
+            <ui:Label text="「界面配置」页从这里加载预制体列表" class="spark-field-note" />
+            <ui:Label text="PLANNED" class="spark-section-header spark-section-header--spaced" />
+            <ui:VisualElement class="spark-planned">
+                <ui:VisualElement class="spark-planned__card">
+                    <ui:VisualElement class="spark-planned__title-row">
+                        <ui:Label text="打包发布" class="spark-planned__title" />
+                        <ui:Label text="规划中" class="spark-planned__status" />
+                    </ui:VisualElement>
+                    <ui:Label text="资源包与 Player 构建入口，按平台组织" class="spark-planned__text" />
+                </ui:VisualElement>
+                <ui:VisualElement class="spark-planned__card">
+                    <ui:VisualElement class="spark-planned__title-row">
+                        <ui:Label text="Define Symbol" class="spark-planned__title" />
+                        <ui:Label text="规划中" class="spark-planned__status" />
+                    </ui:VisualElement>
+                    <ui:Label text="平台 × 包类型（Debug / 内测 / 正式）的预配置" class="spark-planned__text" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

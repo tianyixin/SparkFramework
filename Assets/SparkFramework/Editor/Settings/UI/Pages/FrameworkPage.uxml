@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="GENERAL" class="spark-section-header" />
+            <ui:DropdownField name="launchStageType" label="启动阶段" class="spark-field" />
+            <ui:Toggle name="noSleep" label="防休眠" class="spark-field" />
+            <ui:Toggle name="runInBackground" label="后台运行" class="spark-field" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

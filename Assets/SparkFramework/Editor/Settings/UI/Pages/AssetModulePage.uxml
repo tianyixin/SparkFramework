@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="GENERAL" class="spark-section-header" />
+            <ui:DropdownField name="play-mode-field" label="运行模式" class="spark-field" />
+            <ui:SliderInt name="asset-asyncOperationMaxTimeSlice" label="异步处理帧时长（毫秒）" low-value="1" high-value="50" show-input-field="true" class="spark-field" />
+            <ui:Label text="REMOTE" class="spark-section-header" />
+            <uie:PropertyField name="remote-url-list" label="远端根地址" class="spark-field spark-editable spark-collection-field" />
+            <ui:SliderInt name="asset-requestTimeout" label="请求超时（秒）" low-value="0" high-value="60" show-input-field="true" class="spark-field" />
+            <ui:SliderInt name="asset-downloadMaxConcurrency" label="下载最大并发" low-value="0" high-value="16" show-input-field="true" class="spark-field" />
+            <ui:SliderInt name="asset-downloadRetryCount" label="下载重试次数" low-value="0" high-value="3" show-input-field="true" class="spark-field" />
+            <ui:SliderInt name="asset-cleanupInterval" label="清理检查间隔（秒）" low-value="1" high-value="120" show-input-field="true" class="spark-field" />
+            <ui:Label text="DECRYPTION" class="spark-section-header" />
+            <ui:DropdownField name="asset-bundleDecryptorType" label="资源包解密器" class="spark-field" />
+            <ui:DropdownField name="asset-manifestDecryptorType" label="清单解密器" class="spark-field" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

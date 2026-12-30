@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="REFERENCES" class="spark-section-header" />
+            <uie:ObjectField name="audio-catalog" label="声音资源" type="Spark.Runtime.ScriptableObject.AudioCatalog, Spark.Runtime" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-mixer" label="混音器" type="UnityEngine.Audio.AudioMixer, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-sourcePrefab" label="音源预制体" type="UnityEngine.GameObject, UnityEngine.CoreModule" allow-scene-objects="false" class="spark-field" />
+            <ui:Label text="MIXER GROUPS" class="spark-section-header" />
+            <uie:ObjectField name="audio-musicGroup" label="音乐分组" type="UnityEngine.Audio.AudioMixerGroup, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-ambientGroup" label="环境音分组" type="UnityEngine.Audio.AudioMixerGroup, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-voiceGroup" label="语音分组" type="UnityEngine.Audio.AudioMixerGroup, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-sfxGroup" label="音效分组" type="UnityEngine.Audio.AudioMixerGroup, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <uie:ObjectField name="audio-uiGroup" label="界面音效分组" type="UnityEngine.Audio.AudioMixerGroup, UnityEngine.AudioModule" allow-scene-objects="false" class="spark-field" />
+            <ui:Label text="TIMING" class="spark-section-header" />
+            <ui:Slider name="audio-fadeDuration" label="淡入淡出时长" low-value="0" high-value="1" show-input-field="true" class="spark-field" />
+            <ui:SliderInt name="audio-cacheIdleClearSeconds" label="缓存闲置清理（秒）" low-value="0" high-value="600" show-input-field="true" class="spark-field" />
+            <ui:SliderInt name="audio-cleanupInterval" label="清理检查间隔（秒）" low-value="1" high-value="120" show-input-field="true" class="spark-field" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

@@ -1,0 +1,11 @@
+{
+  "name": "com.sparkgame.framework",
+  "version": "0.0.0",
+  "displayName": "Spark Framework",
+  "description": "Unity 中小型游戏客户端通用框架",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.9",
+    "com.unity.ugui": "1.0.0"
+  }
+}

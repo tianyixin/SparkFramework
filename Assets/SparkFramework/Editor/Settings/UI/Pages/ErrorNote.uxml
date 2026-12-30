@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="spark-note spark-note--error spark-note--compact">
+        <ui:Label text="!" class="spark-note__icon" />
+        <ui:Label name="note-text" class="spark-note__text" />
+    </ui:VisualElement>
+</ui:UXML>

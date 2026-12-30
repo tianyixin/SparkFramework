@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="spark-conflict-row">
+        <ui:VisualElement class="spark-conflict-row__icon" />
+        <ui:Label name="conflict-path" class="spark-conflict-row__path" />
+        <ui:Button text="Ping" class="spark-mini-button" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,84 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:VisualElement class="spark-catalog">
+        <uie:Toolbar name="group-tabs" class="spark-catalog__tabs" />
+        <ui:TwoPaneSplitView fixed-pane-index="1" fixed-pane-initial-dimension="425" orientation="Horizontal" class="spark-split">
+            <ui:VisualElement class="spark-catalog__list-pane spark-audio-list">
+                <ui:VisualElement class="spark-catalog__list-toolbar">
+                    <uie:ToolbarSearchField name="search-field" class="spark-catalog__search" />
+                    <ui:Button name="add-button" text="+ 新增" class="spark-catalog__list-action" />
+                </ui:VisualElement>
+                <ui:MultiColumnListView name="entry-list" selection-type="Single" virtualization-method="FixedHeight" fixed-item-height="24" class="spark-table spark-catalog__list" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spark-catalog__detail-pane">
+                <ui:ScrollView vertical-scroller-visibility="Auto" class="spark-page__scroll spark-catalog__detail-scroll">
+                    <ui:VisualElement class="spark-page__body spark-audio-detail">
+                        <ui:Label name="empty-detail" text="未找到匹配的声音条目" class="spark-ui-detail__class" />
+                        <ui:VisualElement name="audio-detail">
+                            <ui:VisualElement name="error-notes" class="spark-catalog__errors" />
+                            <ui:VisualElement class="spark-audio-detail__identity">
+                                <ui:TextField name="key-field" label="Key" class="spark-field spark-audio-detail__key" />
+                                <ui:Toggle name="loop-field" text="循环" class="spark-audio-detail__toggle" />
+                                <ui:Toggle name="cache-field" text="缓存片段" class="spark-audio-detail__toggle" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="spark-audio-detail__section">
+                                <ui:ListView name="clip-list" show-foldout-header="true" header-title="片段" show-bound-collection-size="true"
+                                    show-add-remove-footer="true" show-border="true" reorderable="true" reorder-mode="Animated"
+                                    selection-type="Multiple" virtualization-method="FixedHeight" fixed-item-height="26" class="spark-audio-detail__clips spark-collection-field" />
+                            </ui:VisualElement>
+                            <ui:VisualElement class="spark-audio-detail__section">
+                                <ui:Label text="播放" class="spark-audio-detail__title" />
+                                <ui:VisualElement class="spark-audio-detail__concurrency">
+                                    <ui:SliderInt name="max-concurrent-slider" label="最大并发" class="spark-field" />
+                                    <ui:VisualElement name="max-concurrent-slot" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="spark-audio-detail__section">
+                                <ui:VisualElement class="spark-audio-detail__columns">
+                                    <ui:VisualElement class="spark-audio-detail__column">
+                                        <ui:Label text="音量" class="spark-audio-detail__title" />
+                                        <ui:Slider name="volume-field" low-value="0" high-value="1" show-input-field="true" class="spark-field" />
+                                        <ui:Toggle name="random-volume-field" label="随机音量" class="spark-field" />
+                                        <ui:VisualElement name="volume-range">
+                                            <ui:Slider name="min-volume-field" label="最小" low-value="0" high-value="1" show-input-field="true" class="spark-field" />
+                                            <ui:Slider name="max-volume-field" label="最大" low-value="0" high-value="1" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="spark-audio-detail__column">
+                                        <ui:Label text="音调" class="spark-audio-detail__title" />
+                                        <ui:Slider name="pitch-field" low-value="0" high-value="2" show-input-field="true" class="spark-field" />
+                                        <ui:Toggle name="random-pitch-field" label="随机音调" class="spark-field" />
+                                        <ui:VisualElement name="pitch-range">
+                                            <ui:Slider name="min-pitch-field" label="最小" low-value="0" high-value="2" show-input-field="true" class="spark-field" />
+                                            <ui:Slider name="max-pitch-field" label="最大" low-value="0" high-value="2" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="spark-audio-detail__section">
+                                <ui:VisualElement class="spark-audio-detail__heading">
+                                    <ui:Label text="空间音效" class="spark-audio-detail__title" />
+                                    <ui:Toggle name="is-3d-field" text="启用 3D" class="spark-audio-detail__toggle" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="spatial-group">
+                                    <ui:VisualElement class="spark-audio-detail__columns">
+                                        <ui:VisualElement class="spark-audio-detail__column">
+                                            <ui:Slider name="min-distance-field" label="最小距离" low-value="0" high-value="10" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                        <ui:VisualElement class="spark-audio-detail__column">
+                                            <ui:Slider name="max-distance-field" label="最大距离" low-value="0" high-value="100" show-input-field="true" class="spark-field" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                    <ui:EnumField name="rolloff-field" label="衰减模式" class="spark-field" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement name="entry-actions" class="spark-catalog__detail-footer">
+                    <ui:Button name="cancel-entry-button" text="取消" class="spark-dialog__button" />
+                    <ui:Button name="save-entry-button" text="保存" class="spark-dialog__button spark-dialog__button--primary spark-catalog__save" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:TwoPaneSplitView>
+    </ui:VisualElement>
+</ui:UXML>

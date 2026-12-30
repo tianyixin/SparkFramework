@@ -1,0 +1,41 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <uie:Toolbar class="spark-toolbar">
+        <ui:VisualElement class="spark-flex" />
+        <ui:VisualElement name="unsaved-indicator" class="spark-toolbar__unsaved">
+            <ui:VisualElement class="spark-toolbar__dot" />
+            <ui:Label name="unsaved-label" class="spark-toolbar__unsaved-text" />
+        </ui:VisualElement>
+        <uie:ToolbarButton name="save-button" text="保存" class="spark-toolbar__save" />
+    </uie:Toolbar>
+    <ui:VisualElement name="play-mode-bar" class="spark-play-mode-bar">
+        <ui:Label text="Play Mode 中，所有配置只读。退出 Play Mode 后可继续编辑。" class="spark-play-mode-bar__text" />
+    </ui:VisualElement>
+    <ui:TwoPaneSplitView fixed-pane-index="0" fixed-pane-initial-dimension="200" orientation="Horizontal" class="spark-split">
+        <ui:VisualElement class="spark-nav-pane">
+            <ui:ListView name="nav-list" selection-type="Single" virtualization-method="DynamicHeight" class="spark-nav" />
+            <ui:VisualElement class="spark-nav-footer">
+                <ui:VisualElement class="spark-nav__group">
+                    <ui:VisualElement class="spark-nav__row">
+                        <ui:Label text="ASSETS" class="spark-nav__title" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:ListView name="asset-nav-list" selection-type="Single" virtualization-method="FixedHeight" fixed-item-height="32" class="spark-nav spark-nav--assets" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="spark-page">
+            <ui:VisualElement class="spark-page__header">
+                <ui:VisualElement class="spark-page__heading">
+                    <ui:Label name="page-title" class="spark-page__title" />
+                    <ui:Label name="page-subtitle" class="spark-page__subtitle" />
+                </ui:VisualElement>
+                <ui:VisualElement name="header-actions" class="spark-page__actions" />
+            </ui:VisualElement>
+            <ui:VisualElement name="page-container" class="spark-page__container" />
+        </ui:VisualElement>
+    </ui:TwoPaneSplitView>
+    <ui:VisualElement class="spark-statusbar">
+        <ui:Label text="Location:" class="spark-statusbar__caption" />
+        <ui:Label name="location-label" class="spark-statusbar__path" />
+        <ui:Button name="show-in-project-button" text="Show in Project" class="spark-statusbar__button" />
+    </ui:VisualElement>
+</ui:UXML>

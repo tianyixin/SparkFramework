@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="STORAGE" class="spark-section-header" />
+            <ui:VisualElement name="directory-row" class="spark-field spark-field--row">
+                <ui:Label text="存档目录" class="unity-base-field__label" />
+                <ui:TextField name="value-field" is-read-only="true" class="spark-path-field" />
+                <ui:Button name="edit-button" text="修改" class="spark-path-button" />
+                <ui:Button name="cancel-button" text="取消" class="spark-path-button" />
+            </ui:VisualElement>
+            <ui:Label name="directory-error" text="无法解析存档目录" class="spark-field-note spark-field-note--error" />
+            <ui:Label text="SECURITY" class="spark-section-header" />
+            <ui:VisualElement name="key-row" class="spark-field spark-field--row">
+                <ui:Label text="加密密钥" class="unity-base-field__label" />
+                <ui:TextField name="value-field" is-read-only="true" class="spark-path-field" />
+                <ui:Button name="edit-button" text="修改" class="spark-path-button" />
+                <ui:Button name="cancel-button" text="取消" class="spark-path-button" />
+            </ui:VisualElement>
+            <ui:Label text="CONSTANTS" class="spark-section-header" />
+            <ui:VisualElement class="spark-field spark-field--row">
+                <ui:Label text="设置存储键" class="unity-base-field__label" />
+                <ui:TextField name="settings-prefs-key" class="spark-path-field" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spark-field spark-field--row">
+                <ui:Label text="存档槽位索引键" class="unity-base-field__label" />
+                <ui:TextField name="slot-index-prefs-key" class="spark-path-field" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spark-field spark-field--row">
+                <ui:Label text="存档槽位键前缀" class="unity-base-field__label" />
+                <ui:TextField name="slot-prefs-key-prefix" class="spark-path-field" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spark-field spark-field--row">
+                <ui:Label text="存档文件扩展名" class="unity-base-field__label" />
+                <ui:TextField name="slot-file-extension" class="spark-path-field" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

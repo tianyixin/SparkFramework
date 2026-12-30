@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="GENERAL" class="spark-section-header" />
+            <ui:DropdownField name="pool-safetyCheckMode" label="安全检查" class="spark-field" />
+            <ui:VisualElement name="max-cache-slot" />
+            <ui:Foldout text="默认池配置" value="true" class="spark-foldout">
+                <ui:SliderInt name="pool-defaultPoolConfig-prewarmCount" label="预热数量" low-value="0" high-value="16" show-input-field="true" class="spark-field" />
+                <ui:SliderInt name="pool-defaultPoolConfig-maxCacheCount" label="最大缓存数量" low-value="0" high-value="128" show-input-field="true" class="spark-field" />
+                <ui:VisualElement name="reserve-fields">
+                    <ui:SliderInt name="pool-defaultPoolConfig-minReserveCount" label="最少保留数量" low-value="0" high-value="32" show-input-field="true" class="spark-field" />
+                    <ui:SliderInt name="pool-defaultPoolConfig-minReservePercent" label="最少保留比例（%）" low-value="0" high-value="100" show-input-field="true" class="spark-field" />
+                </ui:VisualElement>
+                <ui:Toggle name="pool-defaultPoolConfig-autoClean" label="自动清理" class="spark-field" />
+                <ui:Toggle name="pool-defaultPoolConfig-autoRelease" label="自动释放" class="spark-field" />
+            </ui:Foldout>
+            <ui:Label text="AUTO EXPAND" class="spark-section-header" />
+            <ui:Toggle name="pool-autoExpand" label="自动扩容" class="spark-field" />
+            <ui:VisualElement name="expand-fields">
+                <ui:SliderInt name="pool-expansionWindowSeconds" label="统计窗口（秒）" low-value="0" high-value="10" show-input-field="true" class="spark-field" />
+                <ui:SliderInt name="pool-expansionTriggerCount" label="触发次数" low-value="1" high-value="10" show-input-field="true" class="spark-field" />
+            </ui:VisualElement>
+            <ui:Label text="AUTO CLEANUP" class="spark-section-header" />
+            <ui:Toggle name="pool-enableAutoCleanup" label="自动清理" class="spark-field" />
+            <ui:VisualElement name="cleanup-fields">
+                <ui:SliderInt name="pool-idleTtlSeconds" label="空闲对象存活（秒）" low-value="0" high-value="300" show-input-field="true" class="spark-field" />
+                <ui:SliderInt name="pool-idlePoolClearSeconds" label="空闲池清除（秒）" low-value="0" high-value="600" show-input-field="true" class="spark-field" />
+                <ui:SliderInt name="pool-cleanupInterval" label="清理检查间隔（秒）" low-value="1" high-value="120" show-input-field="true" class="spark-field" />
+            </ui:VisualElement>
+            <ui:Label text="PER FRAME" class="spark-section-header" />
+            <ui:VisualElement name="per-frame-fields">
+                <ui:SliderInt name="pool-objectPoolsPerFrame" label="每帧处理对象池" low-value="1" high-value="32" show-input-field="true" class="spark-field" />
+                <ui:SliderInt name="pool-gameObjectPoolsPerFrame" label="每帧处理游戏对象池" low-value="1" high-value="32" show-input-field="true" class="spark-field" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

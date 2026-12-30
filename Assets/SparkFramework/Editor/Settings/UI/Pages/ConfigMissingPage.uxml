@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="spark-placeholder">
+        <ui:VisualElement class="spark-empty__icon" />
+        <ui:Label name="missing-title" class="spark-empty__title" />
+        <ui:Button name="create-button" text="新建配置…" class="spark-empty__button" />
+    </ui:VisualElement>
+</ui:UXML>

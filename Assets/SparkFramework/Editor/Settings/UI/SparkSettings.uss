@@ -1,0 +1,1348 @@
+/* 只适配深色主题，颜色取自网页版设计稿 */
+.spark-settings {
+    --spark-bg: #383838;
+    --spark-nav-bg: #333333;
+    --spark-statusbar-bg: #2D2D2D;
+    --spark-border: #232323;
+    --spark-panel-bg: #2F2F2F;
+    --spark-panel-border: #262626;
+    --spark-text: #D2D2D2;
+    --spark-text-strong: #E6E6E6;
+    --spark-text-dim: #A8A8A8;
+    --spark-label: #C8C8C8;
+    --spark-accent: #4A90E2;
+    --spark-selected: #2C5D87;
+    --spark-link: #7FB2F0;
+    --spark-ok: #7BC97B;
+    --spark-error: #FF7B72;
+    --spark-warning: #E5B94E;
+    --spark-muted: #A0A0A0;
+    --spark-pane-bg: #343434;
+    --spark-field-bg: #2A2A2A;
+    --spark-field-border: #1E1E1E;
+    --spark-chip-bg: #464646;
+    --spark-header-bg: #3C3C3C;
+    --spark-disabled: #7A7A7A;
+    --spark-card-border: #2B2B2B;
+    --spark-primary-border: #1F4566;
+    --spark-primary-hover: #346BA0;
+
+    flex-grow: 1;
+    background-color: var(--spark-bg);
+    color: var(--spark-text);
+}
+
+.spark-flex {
+    flex-grow: 1;
+}
+
+/* ---------- 顶部工具栏 ---------- */
+.spark-toolbar__unsaved {
+    flex-direction: row;
+    align-items: center;
+    padding: 0 12px;
+}
+
+.spark-toolbar__dot {
+    width: 7px;
+    height: 7px;
+    margin-right: 6px;
+    border-radius: 4px;
+    background-color: var(--spark-accent);
+}
+
+.spark-toolbar__unsaved-text {
+    padding: 0;
+    color: var(--spark-label);
+    -unity-text-align: middle-left;
+}
+
+.spark-toolbar__save {
+    min-width: 72px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* ---------- Play Mode 提示条 ---------- */
+.spark-play-mode-bar {
+    flex-direction: row;
+    align-items: center;
+    height: 22px;
+    padding: 0 12px;
+    background-color: #5A4A1E;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+}
+
+.spark-play-mode-bar__text {
+    padding: 0;
+    color: #F2DFA6;
+}
+
+/* ---------- 左右分栏 ---------- */
+.spark-split {
+    flex-grow: 1;
+}
+
+.spark-split > .unity-two-pane-split-view__dragline-anchor {
+    background-color: var(--spark-border);
+}
+
+.spark-nav-pane {
+    min-width: 160px;
+    background-color: var(--spark-nav-bg);
+}
+
+.spark-nav {
+    flex-grow: 1;
+    min-height: 0;
+    padding: 4px 0 8px 0;
+}
+
+.spark-nav-footer {
+    height: 50%;
+    flex-shrink: 0;
+    padding: 5px 0 24px;
+    border-top-width: 1px;
+    border-top-color: var(--spark-border);
+    background-color: var(--spark-statusbar-bg);
+}
+
+.spark-nav--assets {
+    height: 64px;
+    flex-grow: 0;
+    padding: 0;
+}
+
+/* ---------- 左侧导航 ---------- */
+.spark-nav__row {
+    flex-direction: row;
+    align-items: center;
+    height: 24px;
+    padding: 0 14px 0 26px;
+}
+
+.spark-nav__icon {
+    display: none;
+}
+
+.spark-nav--assets .spark-nav__row {
+    height: 32px;
+    padding-left: 14px;
+}
+
+.spark-nav--assets .spark-nav__icon {
+    display: flex;
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    margin-right: 7px;
+}
+
+.spark-nav__title {
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding: 0;
+    color: var(--spark-text);
+    -unity-text-align: middle-left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.spark-nav__unsaved {
+    padding: 0;
+    margin-left: 6px;
+    color: var(--spark-link);
+    -unity-font-style: bold;
+}
+
+.spark-nav__status {
+    padding: 0;
+    margin-left: 8px;
+}
+
+.spark-nav__group .spark-nav__row {
+    height: 30px;
+    padding: 8px 14px 0 14px;
+}
+
+.spark-nav__group .spark-nav__title {
+    font-size: 11px;
+    -unity-font-style: bold;
+    letter-spacing: 0.6px;
+    color: var(--spark-text-dim);
+}
+
+/* 选中色不随焦点变化，始终为蓝色 */
+.spark-nav-pane .spark-nav .unity-collection-view__item.unity-collection-view__item--selected {
+    background-color: var(--spark-selected);
+}
+
+.spark-nav-pane .spark-nav .unity-collection-view__item--selected .spark-nav__title {
+    color: #FFFFFF;
+}
+
+.spark-nav-pane .spark-nav .unity-collection-view__item.spark-nav__group:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* ---------- 右侧页面 ---------- */
+.spark-page {
+    flex-grow: 1;
+    min-width: 600px;
+}
+
+.spark-page__header {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 14px 18px 12px 18px;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+}
+
+.spark-page__heading {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.spark-page__title {
+    padding: 0;
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: var(--spark-text-strong);
+}
+
+.spark-page__subtitle {
+    padding: 0;
+    margin-top: 4px;
+    color: var(--spark-text-dim);
+}
+
+.spark-page__actions {
+    flex-direction: row;
+}
+
+.spark-page__action {
+    height: 22px;
+    margin: 0 0 0 12px;
+    padding: 0 10px;
+}
+
+.spark-page__container {
+    flex-grow: 1;
+}
+
+.spark-page__view {
+    flex-grow: 1;
+}
+
+.spark-page__scroll {
+    flex-grow: 1;
+}
+
+.spark-page__body {
+    padding: 0 18px 16px 18px;
+}
+
+/* ---------- 区块标题 ---------- */
+/* USS 不支持 text-transform，区块标题文字直接写成大写 */
+.spark-section-header {
+    margin: 16px 0 4px 0;
+    padding: 0;
+    font-size: 11px;
+    -unity-font-style: bold;
+    letter-spacing: 0.6px;
+    color: var(--spark-text-dim);
+}
+
+/* ---------- 字段行 ---------- */
+/* 标签固定 170px，输入区随窗口宽度扩展 */
+.spark-field {
+    min-height: 22px;
+    margin: 0 0 2px 0;
+    padding: 1px 0 1px 12px;
+}
+
+.spark-field > .unity-base-field__label {
+    width: 170px;
+    min-width: 170px;
+    max-width: 170px;
+    margin-right: 8px;
+    padding-left: 0;
+    color: var(--spark-label);
+    -unity-text-align: middle-left;
+}
+
+.spark-field .unity-base-slider__text-field {
+    width: 56px;
+    min-width: 56px;
+    flex-grow: 0;
+    margin-left: 8px;
+}
+
+/* 折叠组：缩进后缩短标签，保证值列与外层对齐 */
+.spark-foldout {
+    margin: 2px 0 2px 12px;
+}
+
+.spark-foldout > .unity-foldout__toggle {
+    margin-left: 0;
+}
+
+.spark-foldout > .unity-foldout__toggle .unity-label {
+    color: var(--spark-label);
+}
+
+.spark-foldout > .unity-foldout__content {
+    margin-left: 14px;
+}
+
+.spark-foldout .spark-field > .unity-base-field__label {
+    width: 144px;
+    min-width: 144px;
+    max-width: 144px;
+}
+
+/* ---------- 列表 ---------- */
+/* 值列为列表的字段行：标签与列表顶部对齐 */
+/* ---------- 说明条 ---------- */
+.spark-note {
+    flex-direction: row;
+    align-items: flex-start;
+    margin-top: 18px;
+    padding: 8px 10px;
+    background-color: var(--spark-panel-bg);
+    border-width: 1px;
+    border-color: var(--spark-panel-border);
+    border-radius: 3px;
+}
+
+.spark-note__icon {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    margin: 1px 8px 0 0;
+    padding: 0;
+    border-width: 1px;
+    border-radius: 7px;
+    border-color: var(--spark-link);
+    color: var(--spark-link);
+    font-size: 9px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.spark-note__content {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.spark-note__title {
+    padding: 0;
+    margin-bottom: 4px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.spark-note__text {
+    padding: 0;
+    color: var(--spark-label);
+    white-space: normal;
+}
+
+.spark-note--error {
+    margin-top: 10px;
+    background-color: #3A2A2A;
+    border-color: #5A3434;
+}
+
+.spark-note--error .spark-note__icon {
+    border-width: 0;
+    background-color: #D9534F;
+    color: #FFFFFF;
+}
+
+.spark-note--error .spark-note__title,
+.spark-note--error .spark-note__text {
+    color: #F4C7C3;
+}
+
+/* 紧凑错误条：用于页面内逐条列出的校验错误 */
+.spark-note--compact {
+    align-items: center;
+    margin: 0 0 4px 0;
+    padding: 6px 10px;
+}
+
+.spark-note--compact .spark-note__icon {
+    margin-top: 0;
+}
+
+/* ---------- 字段行补充 ---------- */
+/* 非 BaseField 的自定义字段行：标签 + 任意内容横排 */
+.spark-field--row {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* 短输入框，右侧可跟提示文字 */
+.spark-field--short > .unity-base-field__input {
+    flex-grow: 0;
+    width: 80px;
+}
+
+.spark-field__hint {
+    padding: 0;
+    margin-left: 8px;
+    color: var(--spark-text-dim);
+    -unity-text-align: middle-left;
+}
+
+.spark-chip {
+    padding: 1px 8px;
+    border-radius: 3px;
+    background-color: var(--spark-chip-bg);
+    color: var(--spark-text);
+}
+
+/* 子级字段组：缩进方式与折叠组一致，值列保持对齐 */
+.spark-subgroup {
+    margin-left: 26px;
+}
+
+.spark-subgroup .spark-field > .unity-base-field__label {
+    width: 144px;
+    min-width: 144px;
+    max-width: 144px;
+}
+
+/* ---------- 声音目录 ---------- */
+.spark-catalog {
+    flex-grow: 1;
+}
+
+.spark-catalog__tabs {
+    flex-shrink: 0;
+}
+
+.spark-tab {
+    padding: 0 12px;
+}
+
+.spark-tab .unity-toggle__input {
+    flex-direction: row;
+    align-items: center;
+}
+
+.spark-tab__title {
+    padding: 0;
+}
+
+.spark-tab__count {
+    padding: 0;
+    margin-left: 6px;
+    color: var(--spark-text-dim);
+}
+
+.spark-catalog__list-pane {
+    min-width: 180px;
+    background-color: var(--spark-pane-bg);
+}
+
+.spark-catalog__detail-pane {
+    min-width: 425px;
+}
+
+.spark-catalog__detail-scroll {
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.spark-catalog__detail-footer {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    padding: 5px 18px;
+    background-color: var(--spark-pane-bg);
+    border-top-width: 1px;
+    border-top-color: var(--spark-border);
+}
+
+.spark-catalog__detail-footer .spark-dialog__button {
+    flex-basis: 0;
+    flex-grow: 1;
+    min-width: 0;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.spark-catalog__detail-footer .spark-catalog__save {
+    flex-grow: 2;
+    margin-left: 8px;
+}
+
+.spark-catalog__list-toolbar {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px;
+}
+
+.spark-catalog__search {
+    flex-grow: 1;
+    flex-shrink: 1;
+    width: auto;
+    min-width: 60px;
+    margin: 0 6px 0 0;
+}
+
+.spark-catalog__list-action {
+    height: 20px;
+    margin: 0;
+    padding: 0 10px;
+}
+
+.spark-catalog__list {
+    flex-grow: 1;
+}
+
+.spark-catalog .spark-catalog__list .unity-collection-view__item.unity-collection-view__item--selected {
+    background-color: var(--spark-selected);
+}
+
+.spark-catalog__errors {
+    margin-bottom: 6px;
+}
+
+.spark-audio-detail {
+    padding-top: 10px;
+}
+
+.spark-audio-detail__identity,
+.spark-audio-detail__heading,
+.spark-audio-detail__concurrency {
+    flex-direction: row;
+    align-items: center;
+}
+
+.spark-audio-detail__identity {
+    flex-wrap: wrap;
+}
+
+.spark-audio-detail__heading {
+    min-height: 24px;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.spark-audio-detail__section {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--spark-border);
+}
+
+.spark-audio-detail__title {
+    margin: 0;
+    padding: 0;
+    color: var(--spark-text-strong);
+    -unity-font-style: bold;
+}
+
+.spark-audio-detail .spark-field {
+    padding-left: 0;
+}
+
+.spark-audio-detail .spark-field > .unity-base-field__label {
+    width: 68px;
+    min-width: 68px;
+    max-width: 68px;
+    margin-right: 6px;
+}
+
+.spark-audio-detail .spark-field .unity-base-slider__text-field {
+    width: 46px;
+    min-width: 46px;
+    margin-left: 6px;
+}
+
+.spark-audio-detail .spark-audio-detail__key {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 100px;
+}
+
+.spark-audio-detail .spark-audio-detail__key > .unity-base-field__label {
+    width: 26px;
+    min-width: 26px;
+    max-width: 26px;
+}
+
+.spark-audio-detail__toggle {
+    flex-shrink: 0;
+    margin: 0 0 0 8px;
+}
+
+.spark-audio-detail__columns {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-right: -14px;
+}
+
+.spark-audio-detail__column {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 174px;
+    margin-right: 14px;
+}
+
+.spark-audio-detail__concurrency {
+    margin-top: 4px;
+}
+
+.spark-audio-detail__concurrency > .spark-field {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.spark-audio-detail__concurrency > #max-concurrent-slot {
+    flex-shrink: 0;
+    width: 46px;
+    margin: 0 3px 0 6px;
+}
+
+.spark-audio-detail__concurrent-input {
+    margin: 0;
+}
+
+/* 片段列表 */
+.spark-audio-detail__clips .unity-list-view__reorderable-item,
+.spark-audio-detail__clips .unity-list-view__reorderable-item__container {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.spark-audio-detail__clips .unity-list-view__reorderable-item__container {
+    align-self: stretch;
+}
+
+.spark-audio-detail__clips .unity-list-view__reorderable-handle {
+    align-self: center;
+    justify-content: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    translate: 0 -3px;
+}
+
+.spark-audio-clip {
+    flex-direction: row;
+    align-items: center;
+    height: 100%;
+    flex-shrink: 0;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.spark-audio-clip__label {
+    width: 64px;
+    flex-shrink: 0;
+    margin: 0 4px;
+    padding: 0;
+}
+
+.spark-audio-clip > .unity-object-field,
+.spark-audio-clip .unity-object-field__input,
+.spark-audio-clip .unity-object-field-display {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+.spark-audio-clip .unity-object-field__selector {
+    flex-shrink: 0;
+}
+
+.spark-audio-clip__package {
+    width: 80px;
+    height: 19px;
+    flex-shrink: 0;
+    margin: 0 0 0 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    -unity-text-align: middle-left;
+    padding-left: 3px;
+    padding-right: 14px;
+}
+
+.spark-audio-clip__package > .spark-audio-clip__package-arrow {
+    position: absolute;
+    top: 50%;
+    right: 3px;
+    width: 10px;
+    height: 10px;
+    margin: 0;
+    translate: 0 -50%;
+}
+
+.spark-audio-clip__package--centered {
+    -unity-text-align: middle-center;
+}
+
+.spark-field.spark-collection-field {
+    padding-top: 0;
+}
+
+.spark-collection-field .unity-list-view__foldout-header > .unity-foldout__toggle,
+.spark-collection-field .unity-list-view__size-field--with-header {
+    height: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.spark-collection-field .unity-list-view__size-field--with-header {
+    top: 0;
+    width: 72px;
+    min-width: 72px;
+    max-width: 72px;
+}
+
+.spark-collection-field .unity-list-view__foldout-header .unity-foldout__text {
+    -unity-text-align: middle-left;
+    -unity-font-style: bold;
+    color: var(--spark-text-strong);
+}
+
+.spark-collection-field .unity-list-view__foldout-header .unity-scroll-view {
+    margin-top: 3px;
+}
+
+.spark-audio-detail__clips,
+.spark-audio-detail__clips .unity-scroll-view {
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.spark-audio-detail__clips .unity-list-view__empty-label {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    -unity-text-align: middle-left;
+}
+
+/* ---------- 底部状态栏 ---------- */
+.spark-statusbar {
+    flex-direction: row;
+    align-items: center;
+    height: 26px;
+    flex-shrink: 0;
+    padding: 0 6px 0 12px;
+    background-color: var(--spark-statusbar-bg);
+    border-top-width: 1px;
+    border-top-color: var(--spark-border);
+}
+
+.spark-statusbar__caption {
+    padding: 0;
+    margin-right: 8px;
+    color: var(--spark-text-dim);
+}
+
+.spark-statusbar__path {
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding: 0;
+    -unity-text-align: middle-left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.spark-statusbar__button {
+    height: 20px;
+    margin: 0;
+    padding: 0 10px;
+}
+
+/* ---------- 通用 ---------- */
+.spark-mini-button {
+    height: 18px;
+    margin: 0 0 0 8px;
+    padding: 0 8px;
+}
+
+.spark-status--ok {
+    color: var(--spark-ok);
+}
+
+.spark-status--error {
+    color: var(--spark-error);
+}
+
+.spark-status--warning {
+    color: var(--spark-warning);
+}
+
+.spark-status--muted {
+    color: var(--spark-muted);
+}
+
+.spark-hint {
+    margin-top: 8px;
+    padding: 0;
+    white-space: normal;
+    color: var(--spark-text-dim);
+}
+
+/* ---------- 配置冲突 ---------- */
+.spark-conflict-list {
+    margin-top: 12px;
+    border-width: 1px;
+    border-color: var(--spark-border);
+    border-radius: 3px;
+}
+
+.spark-conflict-list__header {
+    height: 22px;
+    padding: 0 10px;
+    background-color: #3C3C3C;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+    color: var(--spark-label);
+    -unity-text-align: middle-left;
+}
+
+.spark-conflict-row {
+    flex-direction: row;
+    align-items: center;
+    height: 24px;
+    padding: 0 10px;
+    border-bottom-width: 1px;
+    border-bottom-color: #2B2B2B;
+}
+
+.spark-conflict-row__icon {
+    width: 10px;
+    height: 10px;
+    margin-right: 8px;
+    border-width: 1px;
+    border-radius: 2px;
+    border-color: var(--spark-link);
+}
+
+.spark-conflict-row__path {
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding: 0;
+    -unity-text-align: middle-left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ---------- 空状态 / 占位页 ---------- */
+.spark-placeholder {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 24px 60px 24px;
+}
+
+.spark-empty__icon {
+    width: 28px;
+    height: 34px;
+    margin-bottom: 12px;
+    border-width: 2px;
+    border-radius: 3px;
+    border-color: #7A7A7A;
+}
+
+.spark-empty__title {
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 14px;
+    -unity-font-style: bold;
+    color: var(--spark-text-strong);
+}
+
+.spark-empty__button {
+    height: 24px;
+    margin-top: 14px;
+    padding: 0 14px;
+}
+
+.spark-placeholder__message {
+    padding: 0;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--spark-text-dim);
+}
+
+/* ---------- UI 界面 ---------- */
+.spark-ui-list {
+    min-width: 328px;
+}
+
+.spark-audio-list {
+    min-width: 335px;
+}
+
+.spark-table {
+    border-top-width: 1px;
+    border-color: var(--spark-border);
+}
+
+.spark-table .unity-multi-column-header {
+    background-color: var(--spark-header-bg);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+}
+
+.spark-ui-list .unity-multi-column-header__column {
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+.spark-ui-list .unity-multi-column-header__column__sort-indicator {
+    flex-shrink: 0;
+    margin-right: 4px;
+}
+
+.spark-table .unity-collection-view__item.unity-collection-view__item--selected {
+    background-color: var(--spark-selected);
+}
+
+.spark-table__cell {
+    flex-grow: 1;
+    padding: 0 0 0 6px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+    color: var(--spark-text);
+}
+
+.spark-table__centered {
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+}
+
+.spark-table__cell--error {
+    color: var(--spark-error);
+}
+
+.spark-table__delete {
+    width: 20px;
+    height: 20px;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    margin: 2px 0;
+    padding: 0;
+}
+
+.spark-table__delete-icon {
+    width: 12px;
+    height: 12px;
+}
+
+/* 组件状态配色 */
+.spark-state--off {
+    color: var(--spark-muted);
+}
+
+.spark-state--valid {
+    color: var(--spark-ok);
+}
+
+.spark-state--missing {
+    color: var(--spark-error);
+    -unity-font-style: bold;
+}
+
+.spark-state--na {
+    color: var(--spark-disabled);
+}
+
+.spark-ui-detail {
+    padding-top: 10px;
+}
+
+.spark-ui-detail__heading,
+.spark-ui-detail__placement,
+.spark-ui-detail__reference {
+    flex-direction: row;
+    align-items: center;
+}
+
+.spark-ui-detail__heading {
+    justify-content: space-between;
+    min-height: 24px;
+    margin-bottom: 4px;
+}
+
+.spark-ui-detail__heading--compact {
+    margin-bottom: 0;
+}
+
+.spark-ui-detail__heading > .unity-toggle {
+    margin: 0;
+}
+
+.spark-ui-detail__reference {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    min-height: 20px;
+    border-width: 1px;
+    border-radius: 3px;
+    border-color: var(--spark-field-border);
+    background-color: var(--spark-field-bg);
+}
+
+.spark-ui-detail__reference-ping {
+    flex-direction: row;
+    align-items: center;
+    align-self: stretch;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0 5px;
+    border-width: 0;
+    background-color: transparent;
+    background-image: none;
+}
+
+.spark-ui-detail__reference-selector {
+    align-self: stretch;
+    flex-shrink: 0;
+}
+
+.spark-ui-detail__icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-right: 6px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.spark-ui-detail__heading > .spark-page__action {
+    flex-shrink: 0;
+    margin-left: 4px;
+}
+
+.spark-ui-detail__section {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--spark-border);
+}
+
+.spark-ui-detail__title {
+    margin: 0;
+    padding: 0;
+    color: var(--spark-text-strong);
+    -unity-font-style: bold;
+}
+
+.spark-ui-detail__class {
+    padding: 0;
+    color: var(--spark-text-dim);
+}
+
+.spark-ui-detail__reference-name {
+    flex-shrink: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--spark-text);
+}
+
+.spark-ui-detail__placement {
+    margin-top: 4px;
+}
+
+.spark-ui-detail__placement > #layer-field {
+    flex-grow: 0.6;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.spark-ui-detail__placement > #order-slot {
+    flex-grow: 0.4;
+    flex-basis: 0;
+    min-width: 0;
+    margin-left: 14px;
+}
+
+.spark-ui-detail .spark-field {
+    padding-left: 0;
+}
+
+.spark-ui-detail__placement .spark-field > .unity-base-field__label {
+    width: 38px;
+    min-width: 38px;
+    max-width: 38px;
+    margin-right: 6px;
+}
+
+/* 池参数两列网格 */
+.spark-ui-pool {
+    flex-direction: row;
+    margin-right: -14px;
+}
+
+.spark-ui-pool__column {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin-right: 14px;
+}
+
+.spark-audio-detail__column > .unity-toggle,
+.spark-ui-pool__column > .unity-toggle {
+    align-self: stretch;
+    margin: 0 0 4px 0;
+}
+
+.spark-audio-detail__column > .unity-toggle > .unity-toggle__input,
+.spark-ui-pool__column > .unity-toggle > .unity-toggle__input {
+    justify-content: flex-end;
+}
+
+.spark-ui-pool .spark-field > .unity-base-field__label {
+    width: 68px;
+    min-width: 68px;
+    max-width: 68px;
+    margin-right: 6px;
+}
+
+.spark-ui-pool .spark-field .unity-base-slider__text-field {
+    width: 46px;
+    min-width: 46px;
+    margin-left: 6px;
+}
+
+.spark-ui-status {
+    border-width: 1px;
+    border-color: var(--spark-border);
+}
+
+.spark-ui-status__row {
+    flex-direction: row;
+    min-height: 22px;
+}
+
+.spark-ui-status__row > .spark-table__cell {
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+    padding: 0 4px;
+    -unity-text-align: middle-center;
+}
+
+.spark-ui-status__header {
+    background-color: var(--spark-header-bg);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+}
+
+.spark-ui-status__divider {
+    border-left-width: 1px;
+    border-left-color: var(--spark-border);
+}
+
+/* ---------- 编辑器配置 ---------- */
+/* 只读路径 + 选择按钮 */
+.spark-path-field {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0;
+}
+
+.spark-path-button {
+    height: 20px;
+    margin: 0 0 0 6px;
+    padding: 0 10px;
+}
+
+/* 字段下方说明文字，与值列左侧对齐（12 + 170 + 8） */
+.spark-field-note {
+    padding: 0 0 0 190px;
+    margin-top: 2px;
+    color: var(--spark-text-dim);
+    white-space: normal;
+}
+
+.spark-field-note--error {
+    color: var(--spark-error);
+}
+
+.spark-section-header--spaced {
+    margin-top: 22px;
+}
+
+.spark-planned {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.spark-planned__card {
+    width: 300px;
+    margin: 0 12px 12px 0;
+    padding: 12px;
+    background-color: var(--spark-nav-bg);
+    border-width: 1px;
+    border-color: var(--spark-card-border);
+    border-radius: 3px;
+}
+
+.spark-planned__title-row {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.spark-planned__title {
+    padding: 0;
+    -unity-font-style: bold;
+    color: var(--spark-text-strong);
+}
+
+.spark-planned__status {
+    padding: 0;
+    color: var(--spark-muted);
+}
+
+.spark-planned__text {
+    padding: 0;
+    color: var(--spark-text-dim);
+    white-space: normal;
+}
+
+/* ---------- 共用对话框样式 ---------- */
+.spark-dialog__title {
+    padding: 0;
+    font-size: 14px;
+    -unity-font-style: bold;
+    color: var(--spark-text-strong);
+}
+
+.spark-dialog__button {
+    height: 24px;
+    margin: 0 0 0 8px;
+    padding: 0 16px;
+}
+
+.spark-dialog__button--primary {
+    background-color: var(--spark-selected);
+    border-color: var(--spark-primary-border);
+    color: #FFFFFF;
+}
+
+.spark-dialog__button--primary:hover {
+    background-color: var(--spark-primary-hover);
+}
+
+/* ---------- 界面删除确认 ---------- */
+.spark-delete-backdrop {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.spark-delete-dialog {
+    width: 380px;
+    max-width: 90%;
+    overflow: hidden;
+    background-color: var(--spark-bg);
+    border-width: 1px;
+    border-color: #565656;
+    border-radius: 6px;
+}
+
+.spark-delete-dialog__titlebar {
+    min-height: 32px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6px 0 12px;
+    background-color: var(--spark-statusbar-bg);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--spark-border);
+}
+
+.spark-delete-dialog__close {
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border-width: 0;
+    color: var(--spark-text-dim);
+    font-size: 16px;
+}
+
+.spark-delete-dialog__close:hover {
+    background-color: var(--spark-chip-bg);
+    color: var(--spark-text-strong);
+}
+
+.spark-delete-dialog__body {
+    padding: 16px 18px;
+}
+
+.spark-delete-dialog__message {
+    margin: 0 0 14px 0;
+    padding: 0;
+    color: var(--spark-text);
+    white-space: normal;
+}
+
+.spark-delete-dialog__option {
+    margin: 0;
+    padding: 8px 10px;
+    background-color: var(--spark-panel-bg);
+    border-radius: 3px;
+}
+
+.spark-delete-dialog__actions {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
+.spark-delete-dialog__confirm {
+    color: #FFFFFF;
+    background-color: #A43D38;
+    border-color: #762D29;
+}
+
+.spark-delete-dialog__confirm:hover {
+    background-color: #B74A44;
+}

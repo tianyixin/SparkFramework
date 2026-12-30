@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="spark-nav__row">
+        <ui:Image name="nav-icon" scale-mode="ScaleToFit" picking-mode="Ignore" class="spark-nav__icon" />
+        <ui:Label name="nav-title" class="spark-nav__title" />
+        <ui:Label name="nav-unsaved" text="*" class="spark-nav__unsaved" />
+        <ui:Label name="nav-status" class="spark-nav__status" />
+    </ui:VisualElement>
+</ui:UXML>

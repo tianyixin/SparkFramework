@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:VisualElement class="spark-note spark-note--error">
+                <ui:Label text="!" class="spark-note__icon" />
+                <ui:VisualElement class="spark-note__content">
+                    <ui:Label name="conflict-title" class="spark-note__title" />
+                    <ui:Label text="项目中只能存在一份。请处理多余的资产，面板会自动重新搜索。" class="spark-note__text" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="conflict-list" class="spark-conflict-list">
+                <ui:Label text="冲突资产" class="spark-conflict-list__header" />
+            </ui:VisualElement>
+            <ui:Label text="RUNTIME 下的所有页面共用这份配置，因此一起变为不可编辑。" class="spark-hint" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

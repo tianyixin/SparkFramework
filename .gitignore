@@ -1,0 +1,16 @@
+.idea/.idea.Unity/.idea
+.workbuddy
+.dsh/skills
+.agents/skills
+obj
+Logs
+Packages/com.singularitygroup.hotreload
+Temp
+UserSettings
+Library/
+Assets/Packages
+Assets/TextMesh Pro
+.idea/.idea.SparkFramework-git/.idea
+*.user
+*.csproj
+*.sln

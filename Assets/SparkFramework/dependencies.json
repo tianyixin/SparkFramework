@@ -1,0 +1,11 @@
+{
+  "nugetForUnity": "https://github.com/GlitchEnzo/NuGetForUnity.git?path=/src/NuGetForUnity#v4.5.0",
+  "upm": [
+    { "name": "com.cysharp.unitask", "url": "https://github.com/Cysharp/UniTask.git", "path": "src/UniTask/Assets/Plugins/UniTask", "tag": "2.5.11", "version": "2.5.11" },
+    { "name": "com.cysharp.r3", "url": "https://github.com/Cysharp/R3.git", "path": "src/R3.Unity/Assets/R3.Unity", "tag": "1.3.1", "version": "1.3.1" },
+    { "name": "com.tuyoogame.yooasset", "url": "https://github.com/tuyoogame/YooAsset.git", "path": "Assets/YooAsset", "tag": "3.0.7", "version": "3.0.7" },
+    { "name": "com.cysharp.memorypack", "url": "https://github.com/Cysharp/MemoryPack.git", "path": "src/MemoryPack.Unity/Assets/MemoryPack.Unity", "tag": "1.22.0", "version": "1.22.0" },
+    { "name": "com.code-philosophy.luban", "url": "https://github.com/focus-creative-games/luban_unity.git", "path": "", "tag": "v1.2.0", "version": "1.2.0" },
+    { "name": "me.qiankanglai.loopscrollrect", "url": "https://github.com/qiankanglai/LoopScrollRect.git", "path": "", "tag": "v1.1.6", "version": "1.1.6" }
+  ]
+}

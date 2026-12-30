@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:ScrollView class="spark-page__scroll">
+        <ui:VisualElement class="spark-page__body">
+            <ui:Label text="CANVAS SCALER" class="spark-section-header" />
+            <ui:VisualElement name="reference-resolution-slot" />
+            <ui:Slider name="ui-matchWidthOrHeight" label="宽高匹配权重" low-value="0" high-value="1" show-input-field="true" class="spark-field" />
+            <ui:Label text="CAMERA MODE" class="spark-section-header" />
+            <ui:DropdownField name="ui-sortingLayer" label="排序层" class="spark-field" />
+            <ui:VisualElement name="plane-distance-slot" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>

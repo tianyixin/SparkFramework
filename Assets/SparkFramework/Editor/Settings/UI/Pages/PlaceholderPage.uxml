@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="spark-placeholder">
+        <ui:Label name="placeholder-message" class="spark-placeholder__message" />
+    </ui:VisualElement>
+</ui:UXML>

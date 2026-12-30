@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:Label name="element-label" class="spark-audio-clip__label" picking-mode="Ignore" />
+    <uie:ObjectField type="UnityEngine.AudioClip, UnityEngine.AudioModule" allow-scene-objects="false" />
+    <ui:Button name="clip-package" class="spark-audio-clip__package">
+        <ui:VisualElement class="unity-base-popup-field__arrow spark-audio-clip__package-arrow" picking-mode="Ignore" />
+    </ui:Button>
+    <ui:Label name="clip-missing" text="Missing (Audio Clip)" class="unity-object-field-display__label" picking-mode="Ignore" />
+</ui:UXML>
