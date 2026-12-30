@@ -1,6 +1,6 @@
 {
   "name": "com.sparkgame.framework",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "displayName": "Spark Framework",
   "description": "Unity 中小型游戏客户端通用框架",
   "unity": "2022.3",
