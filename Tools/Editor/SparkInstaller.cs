@@ -22,7 +22,7 @@ namespace Spark.Editor.Installer
         private const string Title = "Spark 框架";
         private const string InstallMenu = "[Spark-Framework]/安装框架";
         private const string UpdateMenu = "[Spark-Framework]/更新框架";
-        private const string RepoUrl = "https://github.com/tianyixin/SparkFramework-Unity.git";
+        private const string RepoUrl = "https://github.com/tianyixin/SparkFramework.git";
         private const string Branch = "main";
         private const string FrameworkDir = "Packages/com.sparkgame.framework";
         private const string VersionFile = FrameworkDir + "/.spark-version";
