@@ -134,3 +134,7 @@ Packages/           第三方依赖
 | [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity) | NuGet 包管理 |
 
 各依赖遵循其自身的许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 许可证
+
+框架代码采用 [MIT](LICENSE) 许可证，第三方依赖除外。
